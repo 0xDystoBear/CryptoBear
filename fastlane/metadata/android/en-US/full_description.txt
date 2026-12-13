@@ -1,0 +1,18 @@
+CryptoBear is a portable digital privacy, applied cryptography, and basic forensic analysis suite for Android, engineered to work 100% offline (INTERNET permission is explicitly removed from AndroidManifest.xml). No files, keys, passwords, or telemetry ever leave your device.
+Features
+
+    EXIF Sanitizer: Inspects and strips hidden metadata (GPS coordinates, camera model, software, timestamps, authorship) from images (JPG, JPEG, PNG, WEBP) and videos (MP4, MOV, M4V, 3GP, MKV, WEBM) without re-encoding video/audio streams.
+    Binary Scanner: Audits the binary structure of files (JPG, PNG, WEBP, GIF, MP4, MOV, M4V, MKV, WEBM, MP3, WAV, PDF) to detect, extract, or clean hidden payloads appended after the official End-of-File (EOF) marker.
+    Steganography (Dual-Slot & Plausible Deniability): Embeds encrypted text messages or files after the EOF marker of carrier media. Supports a dual-slot architecture with an optional decoy password for plausible deniability.
+    Encrypted Vault: Creates and manages a hidden, encrypted folder in internal storage with on-demand transparent decryption (256-bit random master key) and automatic lock on device shutdown/reboot.
+    Universal Locker: Encrypts single files or entire directory trees (preserving empty subfolders) into portable .cbear packages.
+    My Keys (.kbear): Generates, exports, and manages portable cryptographic identities (via text, .kbear file, or QR code) to exchange encrypted files with third parties.
+    Cryptographic Engines & App Disguise: Supports AES-256-GCM, ChaCha20-Poly1305, AES-256-CTR + HMAC-SHA512, AES-256-CBC + HMAC-SHA256, Dual/Triple Cascading ciphers, custom PBKDF2 schemes (150k–600k iterations), and 25 system icon/name disguises.
+
+Author
+
+0xDystoBear
+
+License
+
+This project is free software licensed under the GNU General Public License v3.0 (GPL-3.0). See the LICENSE file for details.

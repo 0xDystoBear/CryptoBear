@@ -1,0 +1,10 @@
+# 1. Puntos de entrada del sistema declarados en AndroidManifest.xml (MainActivity, VaultBootReceiver)
+-keep public class * extends android.app.Activity
+-keep public class * extends android.content.BroadcastReceiver
+
+# 2. ZXing (escáner y generador de códigos QR)
+-keep class com.google.zxing.** { *; }
+-keep class com.journeyapps.barcodescanner.** { *; }
+
+# 3. Biometría
+-keep class androidx.biometric.** { *; }

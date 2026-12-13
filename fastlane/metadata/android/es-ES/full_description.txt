@@ -1,0 +1,18 @@
+CryptoBear es una suite portátil de privacidad digital, criptografía aplicada y análisis forense básico para Android diseñada para funcionar 100 % sin conexión a internet (el permiso INTERNET está eliminado explícitamente del AndroidManifest.xml). Ningún archivo, clave, contraseña o telemetría sale jamás de tu dispositivo.
+Herramientas incluidas
+
+    Limpiador EXIF: Analiza y elimina metadatos ocultos (ubicación GPS, cámara, software, fecha/hora y autoría) en imágenes (JPG, JPEG, PNG, WEBP) y vídeos (MP4, MOV, M4V, 3GP, MKV, WEBM) sin recodificar vídeo ni audio.
+    Escáner Binario: Inspecciona la estructura binaria de archivos (JPG, PNG, WEBP, GIF, MP4, MOV, M4V, MKV, WEBM, MP3, WAV, PDF) para detectar, extraer o limpiar datos ocultos tras la marca oficial de fin de archivo (EOF).
+    Esteganografía (Doble Ranura y Negación Plausible): Oculta mensajes de texto o archivos cifrados tras el EOF de un archivo portador. Incluye arquitectura de doble ranura con contraseña señuelo opcional para negación plausible.
+    Bóveda Cifrada: Crea y gestiona una carpeta oculta y cifrada en el almacenamiento interno con descifrado transparente bajo demanda (clave maestra aleatoria de 256 bits) y bloqueo automático al apagar o reiniciar el teléfono.
+    Cifrador Universal: Cifra archivos sueltos o carpetas completas (incluyendo subcarpetas vacías) generando paquetes portátiles .cbear.
+    Mis Llaves (.kbear): Genera, comparte y gestiona identidades criptográficas portátiles (mediante texto, archivo .kbear o código QR) para cifrar archivos para terceros.
+    Motores Criptográficos y Camuflaje: Soporta AES-256-GCM, ChaCha20-Poly1305, AES-256-CTR + HMAC-SHA512, AES-256-CBC + HMAC-SHA256, cifrado en cascada doble/triple, esquemas personalizados PBKDF2 (150k–600k iteraciones) y 25 disfraces de icono y nombre del sistema.
+
+Autor
+
+0xDystoBear
+
+Licencia
+
+Este proyecto es software libre bajo la licencia GNU General Public License v3.0 (GPL-3.0). Consulta el archivo LICENSE para más información.
