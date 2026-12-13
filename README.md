@@ -1,3 +1,5 @@
+![CryptoBear Logo](fastlane/metadata/android/en-US/images/icon.png)
+
 # CryptoBear
 **Autor: 0xDystoBear (2026)**
 
