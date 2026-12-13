@@ -18,6 +18,10 @@
 6. **My Keys (`.kbear`)**: Generates, exports, and manages portable cryptographic identities (via text, `.kbear` file, or QR code) to exchange encrypted files with third parties.
 7. **Cryptographic Engines & App Disguise**: Supports `AES-256-GCM`, `ChaCha20-Poly1305`, `AES-256-CTR + HMAC-SHA512`, `AES-256-CBC + HMAC-SHA256`, Dual/Triple Cascading ciphers, custom `PBKDF2` schemes (`150k–600k` iterations), and 25 system icon/name disguises.
 
+### 📲 Download & Updates
+* **Direct APK**: Download the latest signed APK from GitHub Releases: https://github.com/0xDystoBear/CryptoBear/releases
+* **Obtainium**: Add `https://github.com/0xDystoBear/CryptoBear` directly in Obtainium to install and receive automatic updates directly from GitHub.
+
 ### 🛠️ How to Build from Source
 1. Clone the repository:
    ```bash
@@ -47,6 +51,10 @@ This project is free software licensed under the **GNU General Public License v3
 5. **Cifrador Universal**: Cifra archivos sueltos o carpetas completas (incluyendo subcarpetas vacías) generando paquetes portátiles `.cbear`.
 6. **Mis Llaves (`.kbear`)**: Genera, comparte y gestiona identidades criptográficas portátiles (mediante texto, archivo `.kbear` o código QR) para cifrar archivos para terceros.
 7. **Motores Criptográficos y Camuflaje**: Soporta `AES-256-GCM`, `ChaCha20-Poly1305`, `AES-256-CTR + HMAC-SHA512`, `AES-256-CBC + HMAC-SHA256`, cifrado en cascada doble/triple, esquemas personalizados `PBKDF2` (`150k–600k` iteraciones) y 25 disfraces de icono y nombre del sistema.
+
+### 📲 Descarga y actualizaciones
+* **APK directo**: Descarga la última versión firmada desde GitHub Releases: https://github.com/0xDystoBear/CryptoBear/releases
+* **Obtainium**: Añade `https://github.com/0xDystoBear/CryptoBear` directamente en Obtainium para instalar la app y recibir actualizaciones automáticas desde GitHub.
 
 ### 🛠️ Cómo compilar desde el código fuente
 1. Clona el repositorio:
