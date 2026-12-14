@@ -1,4 +1,6 @@
-![CryptoBear Logo](fastlane/metadata/android/en-US/images/icon.png)
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/icon.png" width="140" alt="CryptoBear Logo" />
+</p>
 
 # CryptoBear
 **Autor: 0xDystoBear (2026)**
